@@ -47,5 +47,6 @@ public class WAP2_3 {
         // Testing Object varargs (can accept mixed types)
         B.display("Test String", 100, 45.5, new java.util.Date());
     }
+
 }
 
